@@ -1,4 +1,3 @@
-# InteractsWithAccessCodes Trait Methods
 This page will cover the methods available to your models after using the trait on your model. The source for all these traits can be found [here](https://github.com/TraffordFewster/access-code/blob/master/src/Traits/InteractsWithAccessCodes.php).
 
 ## `public function accessCodes(): MorphMany`
