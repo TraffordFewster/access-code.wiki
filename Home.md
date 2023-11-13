@@ -1,5 +1,3 @@
-# Welcome to the access-code wiki!
-
 ## Introduction
 This is a simple Laravel Package for making access codes for you models that can then be used elsewhere such as in Door Control Systems.
 
