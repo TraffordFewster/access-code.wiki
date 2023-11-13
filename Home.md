@@ -25,6 +25,7 @@ class YourModel extends Model
     ...
 }
 ```
-You will then have access to all the trait methods on your model with can be found [here](TODO).
+You will then have access to all the trait methods on your model with can be found [here](https://github.com/TraffordFewster/access-code/wiki/InteractsWithAccessCodes).
 
 ## More Documentation
+[Generators](https://github.com/TraffordFewster/access-code/wiki/Generators)
