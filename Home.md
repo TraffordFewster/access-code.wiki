@@ -12,7 +12,7 @@ This package can be installed in any Laravel app with ease, just follow the step
 }
 ```
 2. Run `composer require traffordfewster/access-code`
-3. In your `app.php` Laravel config add `\Traffordfewster\AccessCode\AccessCodeServiceProvider::class` under the Package Service Providers.
+3. In your `app.php` Laravel config add `Traffordfewster\AccessCode\AccessCodeServiceProvider::class` under the Package Service Providers.
 4. Run Migrations on your Laravel App.
 
 ## Integrating with your model
